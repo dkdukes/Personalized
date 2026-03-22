@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personalized Webpage</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="max-w-6xl mx-auto px-4 py-2 bg-gray-100">
+  <h1 class="text-4xl text-center bg-gray-200 px-4 py-3 rounded-lg shadow ">Welcome to our Interactive
+    <span class="font-bold text-4xl">Personalized Webpage</span></h1>
+  <!-- Collecting user information -->
+  <section class="max-w-6xl mx-auto px-4 py-3">
+    <h2 class="text-2xl font-bold text-center my-3">Please enter your information</h2>
+    <form action="" class="bg-gray-200 max-w-md mx-auto my-3 hover:bg-gray-300 rounded-lg shadow focus:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-opacity-50 my-4">
+      <div class="flex flex-col justify-between items-center">
+        <label for="userName" class="px-2 py-1 text-md font-semibold">Full name</label>
+        <input type="text" name="userName" id="userName" class="bg-white px-1"><br />
+        <label for="userAge" class="px-2 py-1 font-semibold">Age</label>
+        <input type="number" name="userAge" id="userAge" class="bg-white  px-1"><br />
+        <button id="btn" class="mx-5 my-2 text-blue-500 bg-gray-300 px-10 py-2 rounded-lg hover:bg-gray-400"
+          onclick="saveUserData()">Submit</button>
+      </div>
+    </form>
+  </section>
+  <!-- Adult content  -->
+  <section class="bg-gray-200 max-w-md mx-auto my-2 px-4 py-3 rounded-lg shadow hover:bg-gray-300 focus:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-opacity-50 my-4">
+    <h2 id="content" class="text-xl font-bold"> </h2>
+    <p id="content-p" class="text-lg font-medium text-red-400"> </p>
+  </section>
+  <!-- Personalized greeting -->
+  <section class="bg-gray-200 max-w-md mx-auto my-4 px-4 py-3 rounded-lg shadow hover:bg-gray-300 focus:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-opacity-50">
+    <h2 id="greeting" class="text-md font-sm "></h2>
+  </section>
+
+  <!-- Age in months -->
+  <section class="bg-gray-200 max-w-md mx-auto my-4 py-3 px-4 rounded-lg shadow hover:bg-gray-300 focus:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-opacity-50">
+    <h2 id="ageInMonths" class="text-xl font-serif"> </h2>
+  </section>
+
+  <!-- Motivational quote -->
+  <section class="bg-gray-200 max-w-md mx-auto my-4 py-3 px-4 rounded-lg shadow hover:bg-gray-300 focus:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-opacity-50">
+    <h2 id="motivationalQuote" class="text-lg font-medium text-orange-400 font-arial"> </h2>
+  </section>
+  <script src="script.js"></script>
+</body>
+
+</html>
